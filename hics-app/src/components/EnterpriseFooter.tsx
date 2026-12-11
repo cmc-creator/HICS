@@ -15,6 +15,8 @@ export default function EnterpriseFooter() {
           <Link to="/delete-account" className="hover:underline text-gray-400">Delete Account</Link>
           <span aria-hidden>·</span>
           <a href="https://nyxcollectivellc.com" target="_blank" rel="noreferrer" className="hover:underline text-gray-400">nyxcollectivellc.com</a>
+          <span aria-hidden>·</span>
+          <a href="https://play.google.com/store/apps/details?id=com.nyxcollective.nyxhicslab" target="_blank" rel="noreferrer" className="hover:underline text-gray-400" onClick={event => { if (/iPhone|iPad|iPod/i.test(navigator.userAgent || '')) event.currentTarget.href = 'https://apps.apple.com/us/app/nyxhicslab/id6837968244'; }}>⭐ Leave a Rating</a>
         </p>
       </div>
     </footer>
